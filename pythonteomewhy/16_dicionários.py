@@ -30,3 +30,16 @@ print(dados_julio.values())
 print("Chaves:", dados_julio.keys())
 
 # %%
+
+for i in [10,20,45,28, "julio"]:
+    print(i)
+# %%
+
+for i in dados_julio:
+    print(i, "->", dados_julio[i])
+# %%
+
+for [chave, valor] in dados_julio.items():
+    print(chave, "->", valor)
+
+# %%
