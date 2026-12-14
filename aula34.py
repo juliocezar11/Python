@@ -13,4 +13,4 @@ while condicao:
     if nome == 'sair':
         break
 
-print ('acabou')
+print('acabou')
